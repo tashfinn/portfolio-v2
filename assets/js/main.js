@@ -2,6 +2,51 @@
  * Tashfin Portfolio — Bento-Grid Dark Luxe Interactive Scripts
  */
 
+/* ---------- Loading screen: counts to 100 while the page loads, then lifts away ---------- */
+(() => {
+    const root = document.documentElement;
+    const loader = document.getElementById("loader");
+    if (!loader) { root.classList.remove("is-loading"); return; }
+    const bar = document.getElementById("loader-bar");
+    const num = document.getElementById("loader-num");
+    // Full intro on the first visit, a quicker one when coming back in the same session
+    let seen = false;
+    try { seen = sessionStorage.getItem("tf-v1-seen") === "1"; sessionStorage.setItem("tf-v1-seen", "1"); } catch (e) {}
+    const MIN_TIME = seen ? 700 : 1700, MAX_TIME = 6000;
+    const start = performance.now();
+    let pageLoaded = document.readyState === "complete";
+    let shown = 0, finished = false;
+    window.addEventListener("load", () => { pageLoaded = true; });
+
+    function tick(now) {
+        const elapsed = now - start;
+        const ready = (pageLoaded && elapsed >= MIN_TIME) || elapsed >= MAX_TIME;
+        // Ease towards 90% while loading, then run to 100% once ready
+        const target = ready ? 100 : Math.min(90, (elapsed / MIN_TIME) * 90);
+        shown += (target - shown) * (ready ? 0.16 : 0.08);
+        if (ready && shown > 99.5) shown = 100;
+        const v = Math.round(shown);
+        if (bar) bar.style.width = shown + "%";
+        if (num) num.textContent = v;
+        if (v >= 100 && !finished) { finished = true; setTimeout(exit, 220); return; }
+        requestAnimationFrame(tick);
+    }
+
+    function exit() {
+        loader.classList.add("is-out");
+        setTimeout(() => {
+            root.classList.add("is-entering");
+            root.classList.remove("is-loading");
+        }, 300);
+        setTimeout(() => {
+            loader.remove();
+            root.classList.remove("has-loader", "is-entering");
+        }, 2400);
+    }
+
+    requestAnimationFrame(tick);
+})();
+
 document.addEventListener("DOMContentLoaded", () => {
     // 1. Dynamic Current Year in Footer
     const yearEl = document.getElementById("current-year");
