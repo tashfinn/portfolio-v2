@@ -1315,3 +1315,26 @@ ul { list-style: none; }
         text-align: center;
     }
 }
+
+/* Portfolio version switch (v1 / v2) */
+.ver-switch {
+    display: inline-flex;
+    padding: 3px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-subtle);
+}
+.ver-switch__btn {
+    min-width: 34px;
+    height: 26px;
+    padding: 0 9px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--radius-pill);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    transition: var(--transition-fast);
+}
+a.ver-switch__btn:hover { color: var(--text-primary); background: rgba(255, 255, 255, 0.08); }
+.ver-switch__btn.is-active { background: var(--accent-gradient); color: #09090b; }
