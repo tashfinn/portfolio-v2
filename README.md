@@ -1,6 +1,6 @@
 # Miftahul Islam Tashfin - Personal Portfolio Website
 
-Welcome to the source code of my personal portfolio website, hosted live at [tashfinn.github.io](https://tashfinn.github.io).
+This is version 1 of my portfolio, kept live at [tashfinn.github.io/portfolio-v1](https://tashfinn.github.io/portfolio-v1/). The current site is at [tashfinn.github.io](https://tashfinn.github.io).
 
 ## 🎨 Overview
 
@@ -27,7 +27,7 @@ Because this project uses vanilla web technologies, there are no dependencies to
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/tashfinn/tashfinn.github.io.git
+   git clone https://github.com/tashfinn/portfolio-v1.git
    ```
 2. Simply open `index.html` in any modern web browser to view the site instantly.
 
