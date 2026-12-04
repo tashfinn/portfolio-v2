@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 // Internal lens parallax on the image
                 if (portraitImg) {
                     const imgShift = progress * 26;
-                    portraitImg.style.transform = `translateY(${(-8 + imgShift).toFixed(1)}%) scale(1.04)`;
+                    portraitImg.style.transform = `scale(1.04)`;
                 }
             }
         }
@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             photoWrapper.style.transform = `perspective(800px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.03, 1.03, 1.03)`;
             if (portraitImg) {
-                portraitImg.style.transform = "translateY(-8%) scale(1.08)";
+                portraitImg.style.transform = "scale(1.07)";
             }
         });
 
