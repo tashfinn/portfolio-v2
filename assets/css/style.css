@@ -1316,7 +1316,7 @@ ul { list-style: none; }
     }
 }
 
-/* Portfolio version switch (v1 / v2) */
+/* Link to the main portfolio, next to this design's version */
 .ver-switch {
     display: inline-flex;
     padding: 3px;
@@ -1437,4 +1437,14 @@ a.ver-switch__btn:hover { color: var(--text-primary); background: rgba(255, 255,
 @media (max-width: 768px) {
     .project-bento-card.featured-wide .project-thumb-preview { aspect-ratio: 16 / 10; }
     .project-badge-tag { top: 0.75rem; left: 0.75rem; font-size: 0.68rem; }
+}
+
+/* Phones: only the "Main" link fits in the top bar */
+@media (max-width: 480px) {
+    .ver-switch__btn.is-active { display: none; }
+}
+
+/* Small phones: keep the project filter inside the screen */
+@media (max-width: 389px) {
+    .filter-btn { padding: 0.45rem min(0.5rem, 1.6vw); font-size: min(0.72rem, 3.2vw); }
 }
