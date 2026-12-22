@@ -1,6 +1,6 @@
 # Miftahul Islam Tashfin - Personal Portfolio Website
 
-This is version 1 of my portfolio, kept live at [tashfinn.github.io/portfolio-v1](https://tashfinn.github.io/portfolio-v1/). The current site is at [tashfinn.github.io](https://tashfinn.github.io).
+This is version 2 of my portfolio, an alternate design kept live at [tashfinn.github.io/portfolio-v1](https://tashfinn.github.io/portfolio-v1/). The main site (version 1) is at [tashfinn.github.io](https://tashfinn.github.io).
 
 ## 🎨 Overview
 

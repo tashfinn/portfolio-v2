@@ -1427,3 +1427,14 @@ a.ver-switch__btn:hover { color: var(--text-primary); background: rgba(255, 255,
 .project-link:hover { border-color: var(--border-accent); color: var(--accent-emerald); transform: translateY(-2px); }
 .project-link.is-primary { background: var(--accent-emerald); border-color: var(--accent-emerald); color: #06130e; }
 .project-link.is-primary:hover { color: #06130e; filter: brightness(1.12); }
+
+/* Project cards: real screenshots instead of icons. The picture grows to use any spare height in the row. */
+.project-thumb-preview { flex: 1 0 auto; aspect-ratio: 16 / 10; }
+.project-bento-card.featured-wide .project-thumb-preview { aspect-ratio: 5 / 2; }
+.project-shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+.project-bento-card:hover .project-shot { transform: scale(1.05); }
+.project-badge-tag { z-index: 1; }
+@media (max-width: 768px) {
+    .project-bento-card.featured-wide .project-thumb-preview { aspect-ratio: 16 / 10; }
+    .project-badge-tag { top: 0.75rem; left: 0.75rem; font-size: 0.68rem; }
+}
