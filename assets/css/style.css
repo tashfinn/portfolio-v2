@@ -1419,3 +1419,11 @@ a.ver-switch__btn:hover { color: var(--text-primary); background: rgba(255, 255,
 .is-entering .hero-main-card { transition-delay: 0.1s; }
 .is-entering .hero-portrait-card { transition-delay: 0.25s; }
 .is-entering .hero-stats-row { transition-delay: 0.4s; }
+
+/* Project cards: website + GitHub links */
+.project-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); }
+.project-link { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0.9rem; border-radius: var(--radius-pill); font-size: 0.8rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+    color: var(--text-primary); background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-subtle); transition: var(--transition-fast); }
+.project-link:hover { border-color: var(--border-accent); color: var(--accent-emerald); transform: translateY(-2px); }
+.project-link.is-primary { background: var(--accent-emerald); border-color: var(--accent-emerald); color: #06130e; }
+.project-link.is-primary:hover { color: #06130e; filter: brightness(1.12); }
